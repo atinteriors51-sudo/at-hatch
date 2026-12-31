@@ -1,5 +1,0 @@
-# Hatchable project manifest. This file marks the folder as a
-# Hatchable project and declares the services it uses.
-# Reference: https://hatchable.com/docs/developers/config
-name = "AT Interiors — Premium Gurgaon Interior Design"
-description = "Premium residential and commercial interior design website for AT Interiors, with Gurgaon service and location pages, project portfolio, SEO infrastructure and enquiry capture."
